@@ -1,4 +1,4 @@
-```CSharp
+```csharp
 namespace EventStore.Logging.Log4Net
 {
 	using System;
