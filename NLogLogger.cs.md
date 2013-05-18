@@ -1,4 +1,4 @@
-```
+```csharp
 namespace EventStore.Logging.NLog
 {
 	using System;
