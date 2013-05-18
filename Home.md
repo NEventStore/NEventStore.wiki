@@ -1,1 +1,1 @@
-Welcome to the EventStore wiki!
+[Logging](Logging)
