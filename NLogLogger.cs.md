@@ -1,3 +1,4 @@
+```
 namespace EventStore.Logging.NLog
 {
 	using System;
@@ -50,3 +51,4 @@ namespace EventStore.Logging.NLog
 		}
 	}
 }
+```
