@@ -1,3 +1,9 @@
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
+
 Jonathan Oliver | @jonathan_oliver | https://github.com/joliver      | http://blog.jonathanoliver.com
 Greg Young      | @gregyoung       | https://github.com/gregoryyoung | http://codebetter.com/gregyoung
 
