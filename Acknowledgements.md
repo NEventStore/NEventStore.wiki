@@ -1,11 +1,6 @@
-
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
-
-Jonathan Oliver | @jonathan_oliver | https://github.com/joliver      | http://blog.jonathanoliver.com
-Greg Young      | @gregyoung       | https://github.com/gregoryyoung | http://codebetter.com/gregyoung
-
+~~~
+Jonathan Oliver     @jonathan_oliver    https://github.com/joliver           http://blog.jonathanoliver.com
+Greg Young          @gregyoung          https://github.com/gregoryyoung      http://codebetter.com/gregyoung
 Andreas Ohlund      @andreas_ohlund     https://github.com/andreasohlund     http://andreasohlund.net
 Jonathan Matheus    @kblooie            https://github.com/kblooie
 Aaron Navarro       @aaron_navarro      https://github.com/anavarro9731
@@ -17,3 +12,4 @@ Damian Hickey       @randompunter       https://github.com/damianh           htt
 John Downey         @jtdowney           https://github.com/jtdowney          http://jtdowney.com
 Jimit Ndiaye        @jimitndiaye        https://github.com/jimitndiaye
 Mikael Östberg      @MikaelOstberg      https://github.com/MikeEast          http://www.inloop.se/
+~~~
