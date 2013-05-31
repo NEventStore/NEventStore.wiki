@@ -1,4 +1,8 @@
-[Jonathan Oliver](http://blog.jonathanoliver.com) ([twitter](http://twitter.com/jonathan_oliver), [github](   https://github.com/joliver))
+[Jonathan Oliver](http://blog.jonathanoliver.com) ([twitter](http://twitter.com/jonathan_oliver), [github](https://github.com/joliver))
+[Greg Young](http://codebetter.com/gregyoung) ([twitter](http://twitter.com/jgregyoung), [github](https://github.com/gregoryyoung))
+
+
+
 Greg Young          @gregyoung          https://github.com/gregoryyoung      http://codebetter.com/gregyoung
 Andreas Ohlund      @andreas_ohlund     https://github.com/andreasohlund     http://andreasohlund.net
 Jonathan Matheus    @kblooie            https://github.com/kblooie
