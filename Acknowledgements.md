@@ -1,6 +1,3 @@
-[s](d)
-
-~~~
 [Jonathan Oliver](http://blog.jonathanoliver.com)     @jonathan_oliver    https://github.com/joliver
 Greg Young          @gregyoung          https://github.com/gregoryyoung      http://codebetter.com/gregyoung
 Andreas Ohlund      @andreas_ohlund     https://github.com/andreasohlund     http://andreasohlund.net
@@ -14,4 +11,3 @@ Damian Hickey       @randompunter       https://github.com/damianh           htt
 John Downey         @jtdowney           https://github.com/jtdowney          http://jtdowney.com
 Jimit Ndiaye        @jimitndiaye        https://github.com/jimitndiaye
 Mikael Östberg      @MikaelOstberg      https://github.com/MikeEast          http://www.inloop.se/
-~~~
