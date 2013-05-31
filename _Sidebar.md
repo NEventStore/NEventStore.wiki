@@ -1,2 +1,2 @@
-1.[[Architectural Overview]]
-1.[[Logging]]
+1. [[Architectural Overview]]
+1. [[Logging]]
