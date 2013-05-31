@@ -1,17 +1,13 @@
-[Jonathan Oliver](http://blog.jonathanoliver.com) ([twitter](http://twitter.com/jonathan_oliver), [github](https://github.com/joliver))
-[Greg Young](http://codebetter.com/gregyoung) ([twitter](http://twitter.com/jgregyoung), [github](https://github.com/gregoryyoung))
-
-
-
-Greg Young          @gregyoung          https://github.com/gregoryyoung      http://codebetter.com/gregyoung
-Andreas Ohlund      @andreas_ohlund     https://github.com/andreasohlund     http://andreasohlund.net
-Jonathan Matheus    @kblooie            https://github.com/kblooie
-Aaron Navarro       @aaron_navarro      https://github.com/anavarro9731
-Simon Green                             https://github.com/CaptainCodeman    http://www.captaincodeman.com
-Chris Nicola        @lucisferre         https://github.com/lucisferre        http://www.lucisferre.net
-Pieter Joost        @pjvds              https://github.com/pjvds             http://ncqrs.org
-Daniel Hoelbling    @tigraine           https://github.com/Tigraine          http://www.tigraine.at
-Damian Hickey       @randompunter       https://github.com/damianh           http://dhickey.ie/
-John Downey         @jtdowney           https://github.com/jtdowney          http://jtdowney.com
-Jimit Ndiaye        @jimitndiaye        https://github.com/jimitndiaye
-Mikael Östberg      @MikaelOstberg      https://github.com/MikeEast          http://www.inloop.se/
+ - [Jonathan Oliver](http://blog.jonathanoliver.com) ([twitter](http://twitter.com/jonathan_oliver), [github](https://github.com/joliver))
+ - [Greg Young](http://codebetter.com/gregyoung) ([twitter](http://twitter.com/jgregyoung), [github](https://github.com/gregoryyoung))
+ - [Andreas Ohlund](http://andreasohlund.net) ([twitter](http://twitter.com/andreas_ohlund), [github](https://github.com/andreasohlund))
+ - [Jonathan Matheus]() ([twitter](http://twitter.com/kblooie), [github](https://github.com/kblooie))
+ - Aaron Navarro ([twitter](http://twitter.com/aaron_navarro), [github](https://github.com/anavarro9731))
+ - [Simon Green](http://www.captaincodeman.com) ([twitter](http://twitter.com/CaptainCodeman), [github](https://github.com/CaptainCodeman))
+ - [Chris Nicola](http://www.lucisferre.net) ([twitter](http://twitter.com/lucisferre), [github](https://github.com/lucisferre))
+ - [Pieter Joost](http://ncqrs.org) ([twitter](http://twitter.com/pjvds), [github](https://github.com/pjvds))
+ - [Daniel Hoelbling](http://www.tigraine.at) ([twitter](http://twitter.com/tigraine), [github](https://github.com/Tigraine))
+ - [Damian Hickey]( http://dhickey.ie/) ([twitter](http://twitter.com/randompunter), [github](https://github.com/damianh))
+ - [John Downey](http://jtdowney.com) ([twitter](http://twitter.com/jtdowney), [github](https://github.com/jtdowney))
+ - [Jimit Ndiaye]() ([twitter](http://twitter.com/jimitndiaye), [github](https://github.com/jimitndiaye))
+ - [Mikael Östberg](http://www.inloop.se/) ([twitter](http://twitter.com/MikaelOstberg), [github](https://github.com/MikeEast))      
