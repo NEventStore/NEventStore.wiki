@@ -1,5 +1,6 @@
 Jonathan Oliver|@jonathan_oliver|https://github.com/joliver|http://blog.jonathanoliver.com
-Greg Young          @gregyoung          https://github.com/gregoryyoung      http://codebetter.com/gregyoung
+Greg Young|@gregyoung|https://github.com/gregoryyoung|http://codebetter.com/gregyoung
+
 Andreas Ohlund      @andreas_ohlund     https://github.com/andreasohlund     http://andreasohlund.net
 Jonathan Matheus    @kblooie            https://github.com/kblooie
 Aaron Navarro       @aaron_navarro      https://github.com/anavarro9731
