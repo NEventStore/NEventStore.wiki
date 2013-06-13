@@ -4,5 +4,6 @@
   - [[Log4Net]]
   - [[NLog]]
 1. [[Running Persistence Tests]]
+1. [[NuGet Packages]]
 1. [[Acknowledgements]]
 1. [[Licence]]
