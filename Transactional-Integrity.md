@@ -13,6 +13,7 @@ Interestingly enough, by making a “commit” the central concept, and yet stil
 The current source code master/trunk commit of the EventStore has reordered slightly the sequence of operations to take advantage of all of the above understanding thus avoiding the overhead of transactional integrity along with the complexity of isolation levels.  But we now need to consider failure conditions and potential race conditions to see how they are handled elegantly by the order of operations when using a relational database.
 
 The current sequence of operations is thus:
+
 1.	Insert a weak reference to the commit using StreamId and CommitSequence into the Dispatch table.
 2.	Insert the actual commit into the Commits table.
 3.	Insert or update the Streams table—insert for the first commit; update for subsequent commits.
@@ -27,7 +28,7 @@ But what about a failure scenario after the Commit row has been inserted and the
 
 In the event the database somehow does fail to update the associated row in the Streams table, the worst possible consequence is that a snapshot that might have otherwise been taken is not taken.  At the same time, the very next commit to occur when the database comes back online will properly update the Streams table.
 
-The above can even be taken to an extreme whereby the Streams table is only ever updated every X commits, thus avoiding the overhead of an additional insert for extremely low-latency systems.  By revising the database insert statement slightly, the Streams table could be updated every 5 commits, for example by performing a modulus the StreamRevision by 5, e.g. (WHERE @StreamRevision % 5 = 0).
+The above can even be taken to an extreme whereby the Streams table is only ever updated every X commits, thus avoiding the overhead of an additional insert for extremely low-latency systems.  By revising the database insert statement slightly, the Streams table could be updated every 5 commits, for example by performing a modulus the StreamRevision by 5, e.g. (`WHERE @StreamRevision % 5 = 0`).
 
 There are several other performance tuning techniques that can be done at the application level to reduce the number of IO operations such that the application becomes bound by CPU, memory speed, and network bandwidth, not to mention all of the streamlining that can be done for infrastructure services, operating system tweaks, and hardware.
 
