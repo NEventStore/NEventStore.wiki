@@ -1,5 +1,3 @@
-## Supported Storage Engines
-
 If you'd like to see another persistence engine or contribute one please check to see if there is an existing open issue or create one.
 
 ### Relational Databases
