@@ -1,5 +1,6 @@
 1. [[Architectural Overview]]
 1. [[Supported Persistence Engines]]
+1. [[Required permissions on persistence back ends]]
 1. [[Transactional Integrity]]
 1. [[Logging]]
   - [[Log4Net]]
