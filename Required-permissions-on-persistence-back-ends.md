@@ -1,6 +1,6 @@
 This pages attempts to provide the minimal permissions for the event persistence back-ends provided for NEventStore.
-# SQL back-ends
-## MS SQL Server 2008R2
+# SQL back-ends #
+## MS SQL Server 2008R2 ##
 **First-time call to InitializeStorageEngine() method** requires that the connecting user must have at least:
 * CONNECT
 * ALTER ANY SCHEMA
