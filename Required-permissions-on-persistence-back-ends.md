@@ -13,3 +13,4 @@ on the database used to host the NEventStore tables dbo.Commits and dbo.Snapshot
 * CONNECT to the database
 * SELECT on dbo.Commits and dbo.Snapshots
 * INSERT on dbo.Commits and dbo.Snapshots
+* UPDATE on dbo.Commits and dbo.Snapshots
