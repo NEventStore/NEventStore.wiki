@@ -1,4 +1,4 @@
-_**This is out of date and should be archived.**_
+_**TODO Cleanup.**_
 
 As outlined in the architectural overview document, the central model in version 2.0 of the EventStore is that of a “commit” consisting of a series of events.  By focusing on a commit we are able to liberate ourselves from the high requirements introduced when using a two-phase commit protocol.  At the same time, by reordering slightly the sequence of operations when performing a commit to the configured persistence engine, the EventStore is able to avoid using transactions at all and yet still maintain transactional integrity, all of which has been outlined in the architectural overview document.  Our purpose here is to understand how we are able to maintain transactional integrity even when it is possible, such as when using a relational database as the configured persistence mechanism.
 
