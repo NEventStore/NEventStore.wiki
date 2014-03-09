@@ -1,4 +1,4 @@
-Copyright (c) 2011-2012 Jonathan Oliver
+Copyright (c) 2011-2014 Jonathan Oliver, Jonathan Matheus, Damian Hickey and Contributors
 
 MIT License 
 
