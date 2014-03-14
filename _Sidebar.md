@@ -1,8 +1,9 @@
 1. [[Home]]
-1. [[Architectural Overview]]
+1. Architecture
+  1. [Overview](Architectural Overview)
+  1. [[Transactional Integrity]]
 1. [[Supported Persistence Engines]]
   -  [[Required permissions on persistence back ends]]
-1. [[Transactional Integrity]]
 1. [[Logging]]
   - [[Log4Net]]
   - [[NLog]]
