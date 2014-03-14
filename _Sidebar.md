@@ -1,4 +1,4 @@
-1. [[Introduction]]
+1. [[Home]]
 1. [[Architectural Overview]]
 1. [[Supported Persistence Engines]]
 1. [[Required permissions on persistence back ends]]
