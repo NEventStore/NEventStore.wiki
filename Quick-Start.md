@@ -27,3 +27,5 @@
 			}
 		}
 	}
+
+For a more complete example, please see [NEventStore.Example](https://github.com/NEventStore/NEventStore-Example).
