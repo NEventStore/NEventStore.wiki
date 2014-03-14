@@ -7,6 +7,7 @@
 1. [[Logging]]
   - [[Log4Net]]
   - [[NLog]]
+1. [[Transaction Support]]
 1. [[Running Persistence Tests]]
 1. [[NuGet Packages]]
 1. [[Acknowledgements]]
