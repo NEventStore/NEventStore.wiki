@@ -11,5 +11,5 @@
 1. [[Transaction Support]]
 1. [[Building]]
 1. [[Running Persistence Tests]]
-1. [[Acknowledgements]]
+1. [[Statement on strong naming / signing]]
 1. [[Licence]]
