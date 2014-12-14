@@ -12,4 +12,4 @@
 1. [[Building]]
 1. [[Running Persistence Tests]]
 1. [[Statement on strong naming]]
-1. [[Licence]]
+1. [[License]]
