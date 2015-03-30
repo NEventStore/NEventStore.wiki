@@ -1,4 +1,4 @@
-The EventStore uses it's own logging abstraction ```NEventStore.Logging.ILog``` which allows you to use the logging provider of your choice.
+The EventStore uses its own logging abstraction ```NEventStore.Logging.ILog``` which allows you to use the logging provider of your choice.
 
 To set the logging provider simply setup the logging factory:
 
