@@ -18,7 +18,6 @@ If you'd like to see another persistence engine or contribute one please check t
 * [Untested] BerkleyDB  
 
 [Complete] PostgreSQL 8.0 (or later)  
-[Complete] Firebird 2.0 (or later)  
 [Complete] Oracle 8.0 (or later)  
 
 ### Embedded Relational Databases
