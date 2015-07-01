@@ -3,7 +3,6 @@ when using event sourcing as storage mechanism. This library is developed with a
 
 ### Get the packages
  - The most recent stable release is available on [nuget.org].(https://nuget.org/packages/NEventStore)
- - CI builds are viewable on our [build server](http://teamcity.nuvemnine.com/project.html?projectId=NEventStore) (login as guest)
  - CI packages are on [myget.org](https://www.myget.org/gallery/neventstore-ci).
  
 
