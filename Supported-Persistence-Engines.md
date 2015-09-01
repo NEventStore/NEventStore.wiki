@@ -26,7 +26,7 @@ If you'd like to see another persistence engine or contribute one please check t
 ### Cloud-based Databases (relational or otherwise)
 [Complete] Microsoft SQL Azure  
 [Complete] Amazon RDS (MySQL)  
-[Complete] Amazon RDS (Oracle)
+[Complete] Amazon RDS (Oracle)  
 [Complete] Amazon RDS (Postgres)
 
 ### Document Databases
