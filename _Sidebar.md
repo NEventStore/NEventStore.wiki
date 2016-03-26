@@ -5,6 +5,7 @@
   1. [[Transactional Integrity]]
 1. [[Supported Persistence Engines]]
   -  [[Required permissions on persistence back ends]]
+  -  [[SQL Server Isolation Levels]]
 1. [[Logging]]
   - [[Log4Net]]
   - [[NLog]]
