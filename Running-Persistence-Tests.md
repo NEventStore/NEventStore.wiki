@@ -15,7 +15,7 @@ The remaining persistence tests have environmental dependencies on installed dat
 ###Examples
 ```
 NEventStore.MongoDB="mongodb://[host]/NEventStore"
-NEventStore.MsSql="Server=[host];Network Library=DBMSSOCN;Database=NEventStore;User Id=NEventStore;Password=NEventStore;"
+NEventStore.MsSql="Server=[host];Database=NEventStore;User Id=NEventStore;Password=NEventStore;"
 NEventStore.MySql="Server=[host];Database=NEventStore;Uid=NEventStore;Pwd=NEventStore;AutoEnlist=false;"
 NEventStore.Oracle="Data Source=[host]:1521/XE;User Id=system;Password=NEventStore;Persist Security Info=True;"
 NEventStore.PostgreSql="Server=[host];Database=NEventStore;Uid=NEventStore;Pwd=NEventStore;Enlist=false;"
