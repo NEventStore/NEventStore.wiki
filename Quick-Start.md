@@ -32,7 +32,7 @@ using (store)
 
 If you are using an inversion of control container, registering the store as Single Instance should be safe, as it is designed to be thread-safe (see [IStoreEvents](https://github.com/NEventStore/NEventStore/blob/master/src/NEventStore/IStoreEvents.cs)).
 
-For a more complete example, please see [NEventStore.Example](https://github.com/NEventStore/NEventStore-Example).
+For a more complete example, please see [NEventStore.Example](https://github.com/NEventStore/NEventStore/tree/master/src/NEventStore.Example).
 
 ## A quick explanation of some of the `Wireup` options
 
@@ -103,4 +103,4 @@ For a more complete example, please see [NEventStore.Example](https://github.com
     - doesn't support read model catch-up, and
     - doesn't ensure event ordering during dispatch (requiring the receiver to resequence messages).
 
-    Use `PollingClient` instead, which solves these issues.
+    Use [Polling Client](https://github.com/NEventStore/NEventStore/tree/master/src/NEventStore.PollingClientExample) instead, which solves these issues.
