@@ -7,4 +7,5 @@ when using event sourcing as storage mechanism. This library is developed with a
  
 
 ### Need Help? Have a Question?
-Ask your question on the [mailing list](https://groups.google.com/forum/#!forum/neventstore) or pop by the [jabbr room](https://jabbr.net/#/rooms/NEventStore).
+ - Ask your question on the [Mailing List](https://groups.google.com/forum/#!forum/neventstore) 
+ - Post an issue in the [Issue Tracker](https://github.com/NEventStore/NEventStore/issues)

@@ -1,4 +1,4 @@
-If you'd like to see another persistence engine or contribute one please check to see if there is an existing open issue or create one.
+If you'd like to see another persistence engine or contribute one, please check to see if there is an existing open issue or create one.
 
 ### Relational Databases
 [Complete] Microsoft SQL Server 2005 (or later)  
@@ -30,5 +30,5 @@ If you'd like to see another persistence engine or contribute one please check t
 [Complete] Amazon RDS (Postgres)
 
 ### Document Databases
-[Complete] RavenDB 2.0 (or later)  
-[Complete] MongoDB 1.6 (or later)  
+[Complete] MongoDB 3.0 (or later)  
+[Unmaintained] RavenDB 2.x (or later) 

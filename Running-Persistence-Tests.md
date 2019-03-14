@@ -12,7 +12,7 @@ The remaining persistence tests have environmental dependencies on installed dat
 1. NEventStore.PostgreSql
 1. NEventStore.RavenDB
 
-###Examples
+### Examples
 ```
 NEventStore.MongoDB="mongodb://[host]/NEventStore"
 NEventStore.MsSql="Server=[host];Database=NEventStore;User Id=NEventStore;Password=NEventStore;"
@@ -23,6 +23,6 @@ NEventStore.RavenDB="Url=http://[host]:8080;Database=NEventStore"
 ```
 **Important**: The connection string in the environment variable MUST BE surrounded by double quotes ("")
 
-###Tips
+### Tips
 1. Use [Rapid Environment Editor](http://www.rapidee.com/).
 1. Modifying an environment variable may require a restart of Visual Studio for a test to pick it up, if you are using the integrated or R# test runner.

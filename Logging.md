@@ -1,7 +1,7 @@
-The EventStore uses its own logging abstraction ```NEventStore.Logging.ILog``` which allows you to use the logging provider of your choice.
+NEventStore uses its own logging abstraction ```NEventStore.Logging.ILog``` which allows you to use the logging provider of your choice.
 
 To set the logging provider simply setup the logging factory:
 
 ```NEventStore.Logging.LogFactory.BuildLogger = type => /* return logger */```
 
-For your convenience here is a [Log4Net](Log4Net) and an [NLog](NLog) implementation of `ILog` that you can drop into your application.
+For your convenience here it is a [Log4Net](Log4Net) and an [NLog](NLog) implementation of `ILog` that you can drop into your application.
