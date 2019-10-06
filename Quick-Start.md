@@ -57,7 +57,7 @@ If you are using an inversion of control container, registering the store as Sin
 
 The Streams that can be opened from the store (calling `CreateStream()` or `OpenStream()`) are not thread-safe (see [IEventStream](https://github.com/NEventStore/NEventStore/blob/master/src/NEventStore/IEventStream.cs)).
 
-For a more complete example, please see [NEventStore.Example](https://github.com/NEventStore/NEventStore/tree/master/src/NEventStore.Example) ans [NEventStore.PollingClientExample](https://github.com/NEventStore/NEventStore/tree/master/src/NEventStore.PollingClientExample).
+For a more complete example, please see [NEventStore.Example](https://github.com/NEventStore/NEventStore/tree/master/src/NEventStore.Example) and [NEventStore.PollingClientExample](https://github.com/NEventStore/NEventStore/tree/master/src/NEventStore.PollingClientExample).
 
 ## A quick explanation of some of the `Wireup` options
 
